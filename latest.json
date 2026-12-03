@@ -1,16 +1,18 @@
 {
-  "version": "1.0.1",
-  "releasedAt": "2026-11-24",
+  "version": "1.0.0",
+  "releasedAt": "2026-12-03",
   "notes": [
-    "装游戏、装整合包、开服务器、管服务器放在同一个软件里，桌面端与网页面板共用一份数据目录",
+    "新版起点：装游戏、装整合包、开服务器、管服务器都在同一个软件里，桌面端与网页面板共用一份数据目录",
     "主页有小屋 3D 皮肤、今日心情手账、小屋速览与常用入口；全站点击带低密度樱花粒子",
-    "下载浮窗是独立桌面小窗，一圈樱花随进度旋转，可拖到桌面任意位置并记住位置，× 能立即停下当前下载",
-    "实例独立目录，自带 Java，微软正版设备码登录与离线账号，整合包支持 mrpack / CurseForge / MultiMC / HMCL / 纯 mods",
-    "16 种服务端类型、一键开服、导入服务器包、配置编辑、备份与还原、automod 模组同步",
+    "下载浮窗是独立桌面小窗，一圈樱花随进度旋转，可拖到桌面任意位置并记住位置",
+    "游戏独立目录（mods / config / saves / natives），自带 Java，微软正版设备码登录与离线账号",
+    "整合包支持 mrpack / CurseForge / MultiMC / HMCL / 纯 mods；模组与资源包走 Modrinth，26.3 实测可用",
+    "16 种服务端类型、一键开服、导入服务器包与本地服务端、配置编辑、备份与还原、automod 模组同步",
     "网页面板多用户与三级权限、实时日志、常用指令、审计与进程管理、远程节点",
-    "双端浅粉玻璃视觉与深粉灰文字，下拉为圆角玻璃弹层，顶栏实时显示上下行速率与整机帧率"
+    "整体 UI 改用 CozyUI+ 木色容器界面 + AutumnPack 秋季全景主菜单；客户端补齐环境音、粒子与风声",
+    "服务器侧补齐农夫乐事料理、Crop & Kettle、CobbleFurnies / Macaw's Furniture、Rechiseled 与和平生物"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.1/CSY_Glimmer_1.0.1.exe",
-  "sha256": "2eed0e4efb543a182168d92f72f5367d6540e741be9c1a24216c94862064d78f",
-  "size": 81377739
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.0/CSY_Glimmer_1.0.0.exe",
+  "sha256": "9f4ab053deafe681b8364a6023843f7d818cc9be7938d25b9c26a6143670778b",
+  "size": 82379744
 }
