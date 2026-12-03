@@ -42,7 +42,7 @@
 
 **服务器（桌面 + 网页双端）**
 
-- 支持 16 种服务端：Vanilla、Paper、Folia、Purpur、Spigot、Leaves、Fabric、Quilt、Forge、NeoForge、Mohist（墨端）、Arclight、CatServer、Velocity、Waterfall、BungeeCord
+- 支持 16 种服务端：Vanilla、Paper、Folia、Purpur、Spigot、Leaves、Fabric、Quilt、Forge、NeoForge、Mohist（墨端）、Arclight、CatServer、Velocity、Waterfall、BungeeCord（括号里是界面上的中文别名）
   - 自动下载安装：Vanilla / Paper / Folia / Leaves / Fabric / Quilt / Forge / Velocity / Waterfall
   - 网页端支持「一键开服」（先选类型与版本，再填端口与内存）与「导入服务器包」（上传 zip，自动解压、识别核心 jar 与 server.properties，保留世界与配置）
   - 源不可达时可「导入本地服务端」直接放 jar：Purpur / Spigot / BungeeCord / NeoForge / Mohist / Arclight / CatServer
@@ -74,7 +74,7 @@ npm run dev         # 开发模式（Vite 热更新 + Electron 热重启）
 
 ### 双端分工
 
-- **客户端**：启动游戏、实例与版本、整合包、模组、账号、外观设置，以及服务器启停、控制台与玩家查看
+- **客户端**：左侧导航为「主页 / 游戏 / 下载 / 整合包 / 模组与资源 / 服务器 / 联机插件 / 背景音乐 / 外观 / 设置 / 关于」，账号在顶栏账号卡里切换（账号中心含微软正版、离线账号、皮肤）
 - **网页端**：服务器完整管理——新建服务器、类型与版本、配置编辑、备份、automod 同步、节点与用户权限、审计
 
 两端共用同一份数据目录（默认 `%APPDATA%\CSY_Glimmer`，可用 `CSY_GLIMMER_HOME` 覆盖），单独启动面板也能看到客户端创建的服务器。
@@ -83,7 +83,7 @@ npm run dev         # 开发模式（Vite 热更新 + Electron 热重启）
 
 - 默认随启动器在 `http://127.0.0.1:27123` 开启（端口可在「设置」改，被占用会自动顺延）
 - 首次启动创建管理员账号，写入 `config/panel/initial-credentials.txt`，登录后请立刻修改密码
-- 面板入口收在客户端「开服小站」页的卡片：卡片显示网页端账号与初始密码，点「打开网页面板」会自动带上账号密码并复制初始密码；网页端改密后卡片只显示掩码，并可一键重置
+- 面板入口收在客户端「服务器」页的「网页面板」卡片（主页「开服小站」快捷入口跳到同一页）：卡片显示网页端账号与初始密码，点「打开网页面板」会自动带上账号密码并复制初始密码；网页端改密后卡片只显示掩码，并可一键重置
 - 也可单独运行：`npm run panel`；默认监听 `0.0.0.0`，局域网可访问，左下角可一键复制面板地址
 - 登录页是大字欢迎 + 居中登录卡；退出客户端后删除 `config/panel` 目录可恢复初始管理员（只在本机有效）
 
@@ -110,15 +110,17 @@ CSY_Glimmer/
 │   ├── config.json         设置、账号、实例列表
 │   ├── servers.json        服务器与节点列表
 │   ├── appearance/         自定义背景图与本地图库
-│   ├── skins/              本地皮肤
+│   ├── identity/           适龄确认记录
+│   ├── skins/              本地皮肤（含 library 子目录）
 │   └── panel/              网页面板数据库与初始凭据
 ├── games/                  游戏文件（可以很大，独立备份/迁移）
 │   ├── versions/ libraries/ assets/ meta/
-│   ├── instances/          每个实例的 mods、config、saves、natives
+│   ├── instances/          每个实例的 mods、config、saves、natives、resourcepacks
 │   └── modpacks/           下载中的整合包
 ├── servers/                每个服务器一个目录（server.jar、world、automod、backups）
+├── launch/                 导入服务器的启动参数（按服务器 id 分目录，不往原目录写文件）
 ├── backups/                实例备份 zip
-├── runtime/java/           自动下载的 JRE
+├── runtime/                java/（自动下载的 JRE）、cache/（插件与服务端类型清单缓存）
 └── logs/
 ```
 
@@ -156,6 +158,7 @@ npm run pack:nsis    # 安装版，可自选安装目录
 
 ```bash
 npm run verify:core         # 版本清单、安装规划、启动参数、ZIP、RCON、UUID、属性
+npm run verify:runtime      # 运行目录结构、Java 选择与实例启动参数组装
 npm run verify:java         # 真实下载 JRE 并执行 java -version，二次调用命中缓存
 npm run verify:servertypes  # 16 类服务端枚举 + 实时版本 + Fabric/Paper 真实下载
 npm run verify:modpack      # 四种整合包格式识别与导入 + 中英文搜索
