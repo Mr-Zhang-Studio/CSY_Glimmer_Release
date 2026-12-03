@@ -1,6 +1,6 @@
 # CSY Glimmer · 萤川 星野
 
-粉色可爱风格的 Minecraft 启动器：装游戏、装整合包、开服务器、管服务器都在同一个软件里。桌面端是 Electron + React，内置网页面板与远程节点，手机或另一台电脑用浏览器就能照看同一批服务器。
+玻璃态可爱风格的 Minecraft 启动器（默认樱花绯，另有 7 套配色）：装游戏、装整合包、开服务器、管服务器都在同一个软件里。桌面端是 Electron + React，内置网页面板，手机或另一台电脑用浏览器就能照看同一批服务器。
 
 - **当前版本**：1.0.0
 - **作者**：Mr.Zhang（张先生） · **联系方式**：ab.c@aliyun.com
@@ -50,7 +50,6 @@
 - 控制台实时日志、指令下发（stdin，无进程时自动降级 RCON）、玩家列表、踢人
 - `server.properties` 可视化编辑、在线世界备份、备份文件可打开目录或删除
 - **automod 模组同步**：服务器目录 `automod/{mods,config,scripts,datapacks}` 放好文件，一键同步到客户端实例；实例绑定服务器后，启动游戏前自动比对并补齐缺失模组与配置
-- 远程节点：目标机器 `npm run agent`，桌面端 / 网页端加节点即可统一管理
 - 网页面板：全中文、多用户、管理员 / 操作员 / 只读三级权限、WebSocket 实时日志、操作审计、新手引导
 
 ## 二、快速开始
@@ -75,7 +74,7 @@ npm run dev         # 开发模式（Vite 热更新 + Electron 热重启）
 ### 双端分工
 
 - **客户端**：左侧导航为「主页 / 游戏 / 下载 / 整合包 / 模组与资源 / 服务器 / 联机插件 / 背景音乐 / 外观 / 设置 / 关于」，账号在顶栏账号卡里切换（账号中心含微软正版、离线账号、皮肤）
-- **网页端**：服务器完整管理——新建服务器、类型与版本、配置编辑、备份、automod 同步、节点与用户权限、审计
+- **网页端**：服务器完整管理——新建服务器、类型与版本、配置编辑、备份、automod 同步、多用户与三级权限、审计
 
 两端共用同一份数据目录（默认 `%APPDATA%\CSY_Glimmer`，可用 `CSY_GLIMMER_HOME` 覆盖），单独启动面板也能看到客户端创建的服务器。
 
@@ -87,19 +86,6 @@ npm run dev         # 开发模式（Vite 热更新 + Electron 热重启）
 - 也可单独运行：`npm run panel`；默认监听 `0.0.0.0`，局域网可访问，左下角可一键复制面板地址
 - 登录页是大字欢迎 + 居中登录卡；退出客户端后删除 `config/panel` 目录可恢复初始管理员（只在本机有效）
 
-### 远程节点
-
-```bash
-# Windows
-set AGENT_TOKEN=你的令牌
-npm run agent
-
-# macOS / Linux
-AGENT_TOKEN=你的令牌 npm run agent
-```
-
-可选环境变量：`AGENT_PORT`（默认 8765）、`AGENT_HOST`、`CSY_GLIMMER_HOME`（节点数据目录）。
-
 ## 三、目录结构
 
 默认数据根目录：Windows `%APPDATA%\CSY_Glimmer`，可用环境变量 `CSY_GLIMMER_HOME` 指到任意位置。
@@ -108,7 +94,7 @@ AGENT_TOKEN=你的令牌 npm run agent
 CSY_Glimmer/
 ├── config/                 配置与凭据（备份这个目录就够了）
 │   ├── config.json         设置、账号、实例列表
-│   ├── servers.json        服务器与节点列表
+│   ├── servers.json        服务器列表
 │   ├── appearance/         自定义背景图与本地图库
 │   ├── identity/           适龄确认记录
 │   ├── skins/              本地皮肤（含 library 子目录）
@@ -129,7 +115,7 @@ CSY_Glimmer/
 ```
 electron/   Electron 主进程与 preload（含桌面下载浮窗）
 core/       纯 Node 核心：版本、启动、Java、账号、整合包、automod、服务器、RCON、ZIP、类型注册表
-server/     网页面板后端 + 远程 agent
+server/     网页面板后端
 web/        网页面板前端（原生 ES Module，无构建步骤）
 src/        启动器界面（React）
 scripts/    校验脚本与开发脚本
@@ -162,11 +148,10 @@ npm run verify:runtime      # 运行目录结构、Java 选择与实例启动参
 npm run verify:java         # 真实下载 JRE 并执行 java -version，二次调用命中缓存
 npm run verify:servertypes  # 16 类服务端枚举 + 实时版本 + Fabric/Paper 真实下载
 npm run verify:modpack      # 四种整合包格式识别与导入 + 中英文搜索
-npm run verify:automod      # automod 清单、本机补齐、远程 agent 拉取
+npm run verify:automod      # automod 清单、本机补齐、客户端同步
 npm run verify:panel        # 面板登录、角色权限、服务器 API、WebSocket、审计
-npm run verify:agent        # 节点接入、远程建服/改配置/删除
 npm run verify:server       # 真实下载服务端并开服、指令、RCON、备份、停止（约 1 分钟）
-npm run verify              # 串行跑前七项
+npm run verify              # 串行跑 core / java / servertypes / modpack / automod / panel
 ```
 
 ## 六、已知边界
@@ -181,7 +166,7 @@ npm run verify              # 串行跑前七项
 
 - 登录凭据与微软令牌只写在本机 `config/` 目录，启动器不会向作者或任何第三方上传
 - 本软件不做实名认证或年龄校验：仅在首次启动弹出 18+ 提醒，勾选确认后即可使用，不收集身份证号、不判断年龄
-- 面板与 agent 之间的令牌只保存在本地配置中，请勿把 `AGENT_TOKEN` 或面板端口暴露到公网
+- 面板登录令牌只保存在本地配置中，请勿把面板端口直接暴露到公网
 
 ## License
 
