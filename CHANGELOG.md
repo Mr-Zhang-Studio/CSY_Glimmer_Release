@@ -8,6 +8,4 @@
 - 游戏独立目录（mods / config / saves / natives），自带 Java，微软正版设备码登录与离线账号
 - 整合包支持 mrpack / CurseForge / MultiMC / HMCL / 纯 mods；模组与资源包走 Modrinth，26.3 实测可用
 - 16 种服务端类型、一键开服、导入服务器包与本地服务端、配置编辑、备份与还原、automod 模组同步
-- 网页面板多用户与三级权限、实时日志、常用指令、审计与进程管理、远程节点
-- 整体 UI 改用 CozyUI+ 木色容器界面 + AutumnPack 秋季全景主菜单；客户端补齐环境音、粒子与风声
-- 服务器侧补齐农夫乐事料理、Crop & Kettle、CobbleFurnies / Macaw's Furniture、Rechiseled 与和平生物
+- 网页面板多用户与三级权限、实时日志、常用指令、审计与进程管理
