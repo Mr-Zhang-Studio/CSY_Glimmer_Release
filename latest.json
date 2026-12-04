@@ -1,13 +1,20 @@
 {
   "version": "1.0.1",
-  "releasedAt": "2026-12-04",
+  "releasedAt": "2026-12-05",
   "notes": [
-    "下载页新增「下载设置」：选定游戏版本后可以自己挑加载器版本（Fabric / Quilt / Forge / NeoForge），不再由程序固定最新版",
+    "下载页新增「下载设置」：选定游戏版本后可以自己挑加载器版本（Fabric/Quilt/Forge/NeoForge），不再由程序固定最新版",
     "可选安装 Fabric API（按游戏版本挑具体版本）与光影加载器 Iris + Sodium，下载完直接进新建的游戏",
-    "服务器新建（客户端与网页面板）可以指定 Fabric / Quilt 加载器版本，和客户端对齐；补上客户端服务器页缺失的「新建服务器」入口",
-    "修掉服务端状态里不显示加载器版本、以及网页面板登录后右下角 `refreshNodeStatusSoon is not defined` 的报错"
+    "服务器新建（客户端与网页面板）可以指定 Fabric/Quilt 加载器版本，和客户端对齐；补上客户端服务器页缺失的「新建服务器」入口",
+    "新版起点：装游戏、装整合包、开服务器、管服务器都在同一个软件里，桌面端与网页面板共用一份数据目录",
+    "主页有小屋 3D 皮肤、今日心情手账、小屋速览与常用入口；全站点击带低密度樱花粒子",
+    "下载浮窗是独立桌面小窗，一圈樱花随进度旋转，可拖到桌面任意位置并记住位置",
+    "游戏独立目录（mods / config / saves / natives），自带 Java，微软正版设备码登录与离线账号",
+    "16 种服务端类型、一键开服、导入服务器包与本地服务端、配置编辑、备份与还原、automod 模组同步",
+    "网页面板多用户与三级权限、实时日志、常用指令、审计与进程管理",
+    "导入已有游戏支持「使用原目录」与「复制到客户端」两种方式：原目录不复制任何文件，删记录不影响存档",
+    "删除游戏会同步清理客户端里的游戏目录（使用原目录的游戏只移除记录）；设置页重排为四个分组、卡片等高对齐"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.1/CSY_Glimmer_1.0.1.exe",
-  "sha256": "23c812357249dd41552842ff344e18fb5da119ce26c27d954535c50f38626254",
-  "size": 82040563
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.1/CSY_Glimmer_1.0.1.exe",
+  "sha256": "53260b593917f329aa75631dd4ae78622ef4322f5115dacc1a64c83f0c874d8d",
+  "size": 82371111
 }
