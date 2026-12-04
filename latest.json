@@ -12,6 +12,6 @@
     "删除游戏会同步清理客户端里的游戏目录（使用原目录的游戏只移除记录）；设置页重排为四个分组、卡片等高对齐"
   ],
   "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.0/CSY_Glimmer_1.0.0.exe",
-  "sha256": "1ae0142c41b47f8b368fa90a6105926b8a22822a6f5f3b1fc5a0bea2001ce634",
-  "size": 82366836
+  "sha256": "3f673591bf4fc2c40267273f59581a7d572cd6c4d7c0b70a7a3aad5b3a418c09",
+  "size": 82365313
 }
