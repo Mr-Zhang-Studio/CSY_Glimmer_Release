@@ -1,14 +1,11 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "releasedAt": "2026-12-05",
   "notes": [
-    "修掉导入游戏/整合包/服务器后中文文件名乱码：zip 文件名按 UTF-8 标志位与 Unicode Path 附加字段识别，没有标记的中文压缩包按 CP936/GBK 解码",
-    "兼容 Windows 右键「压缩到 zip」、7-Zip、Bandizip 等常见工具生成的中文压缩包，导入后目录与文件名保持原样",
-    "顺手把 zip 里的反斜杠分隔符统一成斜杠，避免解压出奇怪的路径",
-    "下载可挑游戏版本/加载器版本/Fabric API/光影加载器；建服可指定加载器版本，桌面端与网页面板同源",
-    "更新替换已修好：不再弹黑窗、旧版会被换成新版，也不会再 ping 本机"
+    "便携版 exe 固定叫 `CSY_Glimmer.exe`，不再在文件名里带版本号：以后更新直接覆盖同一个文件，桌面快捷方式、开机启动项、手动备份都不用再改名字",
+    "版本号照旧能从「关于」页与 `latest.json` 里看到，更新检查、覆盖替换逻辑与以前完全一致"
   ],
-  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.3/CSY_Glimmer_1.0.3.exe",
-  "sha256": "d52909d10f39dbbd5c0041ee70cc11ca8202a69813543cd557ed2866daa14735",
-  "size": 82374440
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.4/CSY_Glimmer.exe",
+  "sha256": "f0d4e5509af9fe839fffba2871556331f83b090d24b736edfd59ce58ec1b81aa",
+  "size": 82377440
 }
