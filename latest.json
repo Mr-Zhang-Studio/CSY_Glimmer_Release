@@ -5,7 +5,7 @@
     "便携版 exe 固定叫 `CSY_Glimmer.exe`，不再在文件名里带版本号：以后更新直接覆盖同一个文件，桌面快捷方式、开机启动项、手动备份都不用再改名字",
     "版本号照旧能从「关于」页与 `latest.json` 里看到，更新检查、覆盖替换逻辑与以前完全一致"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.4/CSY_Glimmer.exe",
-  "sha256": "b332f3826248ad9866409a90dcafb289f128f842c423f7a07d349c2608d14866",
-  "size": 82042307
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.4/CSY_Glimmer.exe",
+  "sha256": "f0d4e5509af9fe839fffba2871556331f83b090d24b736edfd59ce58ec1b81aa",
+  "size": 82377440
 }
