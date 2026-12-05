@@ -1,14 +1,12 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "releasedAt": "2026-12-05",
   "notes": [
-    "修掉更新时弹黑窗、旧版没换掉、一直在 ping 本机的问题：替换助手改为隐藏执行（wscript //B），不再出现 cmd 黑窗",
-    "等旧进程退出改用 WMI 查询，不再用任务列表轮询，也不再 ping 127.0.0.1 当延时",
-    "便携版外层 exe 在运行期间被锁住，退出后改为重试复制并校验大小；新版本启动成功才删备份，起不来自动回滚",
-    "更新时不再询问「游戏还开着」，游戏与服务器原样保留；主进程 3 秒内必然退出，替换助手不会空等",
-    "下载可挑游戏版本/加载器版本/Fabric API/光影加载器；建服可指定加载器版本，桌面端与网页面板同源"
+    "修掉导入游戏/整合包/服务器后中文文件名乱码：zip 文件名按 UTF-8 标志位与 Unicode Path 附加字段识别，没有标记的中文压缩包按 CP936/GBK 解码",
+    "兼容 Windows 右键「压缩到 zip」、7-Zip、Bandizip 等常见工具生成的中文压缩包，导入后目录与文件名保持原样",
+    "顺手把 zip 里的反斜杠分隔符统一成斜杠，避免解压出奇怪的路径"
   ],
-  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.2/CSY_Glimmer_1.0.2.exe",
-  "sha256": "0234ddc6a0e596b324b2a9019575e6c6194620387c7c39883f735c6cc21280b5",
-  "size": 82373770
+  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.3/CSY_Glimmer_1.0.3.exe",
+  "sha256": "9e374aed89f3abec9d9e3be23b831371d0db5f29708f9137df435910be205bb7",
+  "size": 82041993
 }
