@@ -2,12 +2,13 @@
   "version": "1.0.2",
   "releasedAt": "2026-12-05",
   "notes": [
-    "修掉「更新后弹黑窗、旧版没换掉、一直在 ping 本机」：替换助手改成隐藏执行（wscript //B），不再出现 cmd 黑窗",
-    "等待旧进程退出改用 WMI 查询，不再 tasklist/find 轮询，也不再 ping 127.0.0.1 当延时，任务管理器里看不到 ping",
-    "便携版外层 exe 在运行时被 SFX 锁住，退出后改为重试复制并校验大小；新版本启动成功才删除备份，起不来自动回滚旧版",
-    "更新时不再弹「游戏还开着」的询问，游戏与服务器原样保留；主进程 3 秒内必然退出，替换助手不会空等"
+    "修掉更新时弹黑窗、旧版没换掉、一直在 ping 本机的问题：替换助手改为隐藏执行（wscript //B），不再出现 cmd 黑窗",
+    "等旧进程退出改用 WMI 查询，不再用任务列表轮询，也不再 ping 127.0.0.1 当延时",
+    "便携版外层 exe 在运行期间被锁住，退出后改为重试复制并校验大小；新版本启动成功才删备份，起不来自动回滚",
+    "更新时不再询问「游戏还开着」，游戏与服务器原样保留；主进程 3 秒内必然退出，替换助手不会空等",
+    "下载可挑游戏版本/加载器版本/Fabric API/光影加载器；建服可指定加载器版本，桌面端与网页面板同源"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.2/CSY_Glimmer_1.0.2.exe",
-  "sha256": "e38e45857a0895bbc5bcdadadf3c152c3122ae141b64bc71f17b4483e004ceb7",
-  "size": 82039606
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.2/CSY_Glimmer_1.0.2.exe",
+  "sha256": "0234ddc6a0e596b324b2a9019575e6c6194620387c7c39883f735c6cc21280b5",
+  "size": 82373770
 }
