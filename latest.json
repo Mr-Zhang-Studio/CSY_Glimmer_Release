@@ -1,11 +1,11 @@
 {
-  "version": "1.0.4",
-  "releasedAt": "2026-12-05",
+  "version": "1.0.6",
+  "releasedAt": "2026-12-06",
   "notes": [
-    "便携版 exe 固定叫 `CSY_Glimmer.exe`，不再在文件名里带版本号：以后更新直接覆盖同一个文件，桌面快捷方式、开机启动项、手动备份都不用再改名字",
-    "版本号照旧能从「关于」页与 `latest.json` 里看到，更新检查、覆盖替换逻辑与以前完全一致"
+    "修掉启动器左上角图标被挤成竖条的问题：侧栏窄、标题长时 flex 会压缩 `.brand-mark`，42×42 的图标被压到 22 宽；现在图标固定正方形、不参与压缩，图标铺满圆角容器，标题过长改为省略号",
+    "图标加了细白描边、柔和投影和悬停微动效，和玻璃态侧栏更搭"
   ],
-  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.4/CSY_Glimmer.exe",
-  "sha256": "f0d4e5509af9fe839fffba2871556331f83b090d24b736edfd59ce58ec1b81aa",
-  "size": 82377440
+  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.6/CSY_Glimmer.exe",
+  "sha256": "3906b4d6d2c9f8d68d73da1d42016e5878df7d3668ddca4758b8fe44fa22382c",
+  "size": 82044437
 }
