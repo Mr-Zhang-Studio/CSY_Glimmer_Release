@@ -1,13 +1,12 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "releasedAt": "2026-12-06",
   "notes": [
-    "修掉启动器左上角图标被挤成竖条：侧栏窄、标题长时 flex 把 42×42 图标压到 22 宽；现在固定正方形不参与压缩，图标铺满圆角容器，加了细白描边、柔和投影和悬停微动效",
-    "修掉网页端与客户端控制台里 JVM 警告中的中文乱码：进程输出按字节切行，先严格按 UTF-8 解，解不开再按 CP936（GBK）解，跨块的半个汉字也会补齐",
-    "修掉右下角下载浮窗在失败/取消后一直停在最后一帧：主进程补发 failed/cancelled 终止状态，界面收到失败、取消、安装出错都会把浮窗收起来",
-    "开服不再默认生成空的 automod 目录，改成第一次「扫描/导入」时按需创建，服务器目录更干净"
+    "网页端主页的 3D 皮肤补上躯干、手臂、腿的第二层（衣服/外套/长发层）：以前只叠头发的帽子层，从背面看就剩一片浅色，像「皮肤掉色、颜色是空的」",
+    "拖到背面后双击模型立刻回到正面（看得到脸的角度），鼠标悬停会提示「拖动旋转，双击回到正面」",
+    "模型脚下加一层柔和投影，白色/浅色皮肤在近白卡片上也有落脚轮廓，不会糊成一块"
   ],
-  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.6/CSY_Glimmer.exe",
-  "sha256": "cb6a1a4974cbcea5a061559371b9fbc6fb5bd511d8a0e75ef6da920032ff08fc",
-  "size": 82385127
+  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.7/CSY_Glimmer.exe",
+  "sha256": "1656ddc4c887f47482a1e77f2c24d1290b720b0d644bde1b1264b95c7872e9cd",
+  "size": 82042436
 }
