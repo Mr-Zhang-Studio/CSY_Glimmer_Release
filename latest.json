@@ -7,7 +7,11 @@
     "数据目录拆成两个：启动器的 CSY_Glimmer_Client_Data 与管理端的 CSY_Glimmer_Server_Data，各跑各的自动生成；老版本共用的 CSY_Glimmer_Data 会按归属迁移，服务器与存档不会丢，外观 / 3D 皮肤 / 壁纸仍从启动器同步到管理端",
     "启动器不再在后台偷偷起网页面板，端口留给服务器管理端用"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.10/CSY_Glimmer.exe",
-  "sha256": "7e1a7c1af39bbfbf05bf5dd7a44ce64f7150009161dd4d3e48b75a10d1822954",
-  "size": 82031809
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.10/CSY_Glimmer.exe",
+  "sha256": "6e5540a25a5b7c06d87560e30f5ff6ac60727fb3eeb40ea530486b811c794ad6",
+  "size": 314423344,
+  "server": {
+    "name": "CSY_Glimmer_Server.zip",
+    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.10/CSY_Glimmer_Server.zip"
+  }
 }
