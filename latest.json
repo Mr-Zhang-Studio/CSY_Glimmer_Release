@@ -6,7 +6,11 @@
     "服务器管理端点「退出管理端」现在会真正结束后台进程；如果还有服务器在运行，会先问你：先关服务器再退出、强制关闭并退出、还是取消（优雅关闭会走 stop 存盘）",
     "启动器左上角副标题改成可折行，萤川 星野 · Minecraft 启动器 整句都能看全，不再被省略号截断"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.9/CSY_Glimmer.exe",
-  "sha256": "2fea60350e360f7815c6493ae81a3ca2f5ec0a6ff544dc3eebbf94561c5c9c41",
-  "size": 82042228
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.9/CSY_Glimmer.exe",
+  "sha256": "942c1839399606164afe9a415e34eb9f95df38376a7818b615ec748fa6faa04e",
+  "size": 314433037,
+  "server": {
+    "name": "CSY_Glimmer_Server.zip",
+    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.9/CSY_Glimmer_Server.zip"
+  }
 }
