@@ -5,7 +5,11 @@
     "不再自动检查、也不再迁移旧的 CSY_Glimmer_Data：启动器只在自己旁边新建 CSY_Glimmer_Client_Data，管理端只新建 CSY_Glimmer_Server_Data，第一次运行就是干净的全新目录，旧文件留给主人自己整理",
     "外观 / 3D 皮肤 / 壁纸仍从启动器的 CSY_Glimmer_Client_Data 同步到管理端；不会再从任何旧目录里读东西"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.11/CSY_Glimmer.exe",
-  "sha256": "1c18c66ad028baa019f1f3d4f2c0dd145a7a45263fa8f7c8f9aedf7f371b2e11",
-  "size": 82029787
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.11/CSY_Glimmer.exe",
+  "sha256": "7039f07358003d6bd3e5ffc74b6c9e4913010e8d9fe7085ea414b6fee9e3b022",
+  "size": 314419283,
+  "server": {
+    "name": "CSY_Glimmer_Server.zip",
+    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.11/CSY_Glimmer_Server.zip"
+  }
 }
