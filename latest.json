@@ -11,7 +11,11 @@
     "启动器新增更新提醒窗：有新版会温柔地告诉你这版改了什么，可以选「现在更新」或「晚点再说」，更新只换程序文件，存档账号都不动",
     "打包拆成两个产物：启动器（CSY_Glimmer.exe，文件名不带版本号）与服务器管理端（CSY_Glimmer_Server/CSY_Glimmer_Server.exe），两者分开放"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.8/CSY_Glimmer.exe",
-  "sha256": "e9a7e472ce6ae8d4d4d8776123d2d979dc174b59c3916ceed1e3520e33acba35",
-  "size": 82047337
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.8/CSY_Glimmer.exe",
+  "sha256": "8e9de40db92e78fc535e559740e484d29e1c1c170262055a45035f2e2349a3e4",
+  "size": 314435344,
+  "server": {
+    "name": "CSY_Glimmer_Server.zip",
+    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.8/CSY_Glimmer_Server.zip"
+  }
 }
