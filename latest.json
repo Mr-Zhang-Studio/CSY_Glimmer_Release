@@ -6,7 +6,11 @@
     "管理端会自动跟上启动器的外观：运行中每 3 秒检查一次启动器的 config.json 与壁纸、3D 皮肤文件，有变化就复制并刷新面板（启动器后开也能自动检测到）；只复制展示用的账号信息，令牌不会落到管理端",
     "服务器管理端不再需要游戏目录，版本清单缓存放在自己的 cache 里"
   ],
-  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.12/CSY_Glimmer.exe",
-  "sha256": "501f41727eb8fb83320166bbbded0f0e19df1157cc8436429ddbfad4133cc5be",
-  "size": 82032679
+  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.12/CSY_Glimmer.exe",
+  "sha256": "28a5af1cf05b300e9f107068865fcdb685d6cb099e580b7b4d478b74862d7030",
+  "size": 314421245,
+  "server": {
+    "name": "CSY_Glimmer_Server.zip",
+    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.12/CSY_Glimmer_Server.zip"
+  }
 }
