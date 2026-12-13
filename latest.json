@@ -1,17 +1,11 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "releasedAt": "2026-12-13",
   "notes": [
-    "网页面板打开后先停在欢迎页：本机用一次性口令自动登录，网址里不再出现账号密码，点「进入首页」才进服务器总览；换电脑访问时仍可手动登录，登录框不再预填密码",
-    "管理端退出修好了：选「先关服务器再退出」会真的给服务器发 stop、等它把世界存盘并退出（小窗里会显示进度），确认关干净才关管理端；只有明确点「强制关闭并退出」才强杀，没关掉会留在管理端提示，不会偷偷杀进程",
-    "数据目录拆成两个：启动器的 CSY_Glimmer_Client_Data 与管理端的 CSY_Glimmer_Server_Data，各跑各的自动生成；老版本共用的 CSY_Glimmer_Data 会按归属迁移，服务器与存档不会丢，外观 / 3D 皮肤 / 壁纸仍从启动器同步到管理端",
-    "启动器不再在后台偷偷起网页面板，端口留给服务器管理端用"
+    "不再自动检查、也不再迁移旧的 CSY_Glimmer_Data：启动器只在自己旁边新建 CSY_Glimmer_Client_Data，管理端只新建 CSY_Glimmer_Server_Data，第一次运行就是干净的全新目录，旧文件留给主人自己整理",
+    "外观 / 3D 皮肤 / 壁纸仍从启动器的 CSY_Glimmer_Client_Data 同步到管理端；不会再从任何旧目录里读东西"
   ],
-  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.10/CSY_Glimmer.exe",
-  "sha256": "6e5540a25a5b7c06d87560e30f5ff6ac60727fb3eeb40ea530486b811c794ad6",
-  "size": 314423344,
-  "server": {
-    "name": "CSY_Glimmer_Server.zip",
-    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.10/CSY_Glimmer_Server.zip"
-  }
+  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.11/CSY_Glimmer.exe",
+  "sha256": "1c18c66ad028baa019f1f3d4f2c0dd145a7a45263fa8f7c8f9aedf7f371b2e11",
+  "size": 82029787
 }
