@@ -1,15 +1,12 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "releasedAt": "2026-12-13",
   "notes": [
-    "不再自动检查、也不再迁移旧的 CSY_Glimmer_Data：启动器只在自己旁边新建 CSY_Glimmer_Client_Data，管理端只新建 CSY_Glimmer_Server_Data，第一次运行就是干净的全新目录，旧文件留给主人自己整理",
-    "外观 / 3D 皮肤 / 壁纸仍从启动器的 CSY_Glimmer_Client_Data 同步到管理端；不会再从任何旧目录里读东西"
+    "两个 exe 不再各自生成同一套目录：启动器只建自己的 config（账号/外观/皮肤）、games、runtime、logs；服务器管理端只建 config（面板/外观/皮肤）、servers、launch、cache、logs，互相不会再看到对方的目录",
+    "管理端会自动跟上启动器的外观：运行中每 3 秒检查一次启动器的 config.json 与壁纸、3D 皮肤文件，有变化就复制并刷新面板（启动器后开也能自动检测到）；只复制展示用的账号信息，令牌不会落到管理端",
+    "服务器管理端不再需要游戏目录，版本清单缓存放在自己的 cache 里"
   ],
-  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.11/CSY_Glimmer.exe",
-  "sha256": "7039f07358003d6bd3e5ffc74b6c9e4913010e8d9fe7085ea414b6fee9e3b022",
-  "size": 314419283,
-  "server": {
-    "name": "CSY_Glimmer_Server.zip",
-    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.11/CSY_Glimmer_Server.zip"
-  }
+  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.12/CSY_Glimmer.exe",
+  "sha256": "501f41727eb8fb83320166bbbded0f0e19df1157cc8436429ddbfad4133cc5be",
+  "size": 82032679
 }
