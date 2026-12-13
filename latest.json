@@ -1,16 +1,13 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "releasedAt": "2026-12-13",
   "notes": [
-    "启动器里彻底去掉服务器相关界面：侧栏「服务器」菜单、状态卡片里的服务器与网页面板行、主页「开服小站」快捷入口、设置里的网页面板与服务器目录卡片，全部只保留在服务器管理端里",
-    "服务器管理端点「退出管理端」现在会真正结束后台进程；如果还有服务器在运行，会先问你：先关服务器再退出、强制关闭并退出、还是取消（优雅关闭会走 stop 存盘）",
-    "启动器左上角副标题改成可折行，萤川 星野 · Minecraft 启动器 整句都能看全，不再被省略号截断"
+    "网页面板打开后先停在欢迎页：本机用一次性口令自动登录，网址里不再出现账号密码，点「进入首页」才进服务器总览；换电脑访问时仍可手动登录，登录框不再预填密码",
+    "管理端退出修好了：选「先关服务器再退出」会真的给服务器发 stop、等它把世界存盘并退出（小窗里会显示进度），确认关干净才关管理端；只有明确点「强制关闭并退出」才强杀，没关掉会留在管理端提示，不会偷偷杀进程",
+    "数据目录拆成两个：启动器的 CSY_Glimmer_Client_Data 与管理端的 CSY_Glimmer_Server_Data，各跑各的自动生成；老版本共用的 CSY_Glimmer_Data 会按归属迁移，服务器与存档不会丢，外观 / 3D 皮肤 / 壁纸仍从启动器同步到管理端",
+    "启动器不再在后台偷偷起网页面板，端口留给服务器管理端用"
   ],
-  "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.9/CSY_Glimmer.exe",
-  "sha256": "942c1839399606164afe9a415e34eb9f95df38376a7818b615ec748fa6faa04e",
-  "size": 314433037,
-  "server": {
-    "name": "CSY_Glimmer_Server.zip",
-    "url": "https://github.com/Mr-Zhang-Studio/CSY_Glimmer_Release/releases/download/v1.0.9/CSY_Glimmer_Server.zip"
-  }
+  "url": "https://github.com/xiaochaoqwer/CSY_Glimmer_Release/releases/download/v1.0.10/CSY_Glimmer.exe",
+  "sha256": "7e1a7c1af39bbfbf05bf5dd7a44ce64f7150009161dd4d3e48b75a10d1822954",
+  "size": 82031809
 }
